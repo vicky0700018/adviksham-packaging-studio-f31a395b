@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { ServicesPage } from '../components/public-pages';
+import { SiteHeader, SiteFooter } from '../components/site';
+export const Route = createFileRoute('/services')({head:()=>({meta:[{title:'Printing & Packaging Services — Adviksham Enterprises'},{name:'description',content:'Explore custom packaging, paper bags, printed boxes, labels and commercial printing.'},{property:'og:title',content:'Printing & Packaging Services — Adviksham Enterprises'},{property:'og:description',content:'Explore custom packaging, paper bags, printed boxes, labels and commercial printing.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <><SiteHeader/><main><ServicesPage/></main><SiteFooter/></> });

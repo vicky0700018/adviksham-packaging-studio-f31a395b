@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Preserve TanStack Start file routing when bringing in this site, and keep public content and demo admin data browser-local because the supplied brief requires static mock data without a database.

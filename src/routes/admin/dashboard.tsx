@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { AdminDashboard } from '../../components/admin';
+export const Route = createFileRoute('/admin/dashboard')({head:()=>({meta:[{title:'Admin Dashboard — Adviksham Enterprises'},{name:'description',content:'Manage the local demo content for Adviksham Enterprises.'},{property:'og:title',content:'Admin Dashboard — Adviksham Enterprises'},{property:'og:description',content:'Manage the local demo content for Adviksham Enterprises.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary'}]}),component:AdminDashboard});

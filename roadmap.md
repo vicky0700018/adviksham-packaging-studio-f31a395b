@@ -1,0 +1,3 @@
+- [ ] Recreate the Adviksham pages, mock content, admin demo, and bundled photography in the workspace.
+- [ ] Verify public navigation, portfolio filtering, enquiry submission, and demo admin interactions.
+- [ ] Package the finished workspace source as a downloadable ZIP.
